@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="418" viewBox="0 0 880 418" role="img" aria-labelledby="title desc">
+  <title id="title">Experience and education</title>
+  <desc id="desc">Software Infrastructure Engineer at Hyderabad City Police, IT Cell, since September 2026. Infrastructure and Systems Engineering Intern at Medapati Technologies, June to September 2026. Community and Open-Source Contributor at Swecha Telangana, since August 2025. AI and DevOps Tech Lead at VISWAM.ai, May to July 2025. Trainee at SV Global Services, May to November 2024. B.Tech in AI and Machine Learning at SNIST, expected May 2028.</desc>
+  <style>
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .label { font-size: 12px; fill: #8b948e; letter-spacing: 0.6px; }
+    .label.now { fill: #a6f28b; }
+    .role { font-size: 15px; font-weight: 600; fill: #e7eae5; }
+    .org { font-size: 15px; font-weight: 400; fill: #7fb8d9; }
+    .sep { fill: #5b645e; }
+    .date { font-size: 12px; fill: #8b948e; }
+    .note { font-size: 13px; fill: #a9b1ab; }
+  </style>
+
+  <rect x="0.75" y="0.75" width="878.5" height="416.5" rx="12" fill="#101312" stroke="#2c3531" stroke-width="1.5" />
+
+  <line x1="84" y1="40" x2="84" y2="304" stroke="#2c3531" stroke-width="2" />
+
+  <g>
+    <text x="28" y="44" class="mono label now">NOW</text>
+    <circle cx="84" cy="40" r="5" fill="#a6f28b" />
+    <circle cx="84" cy="40" r="9" fill="none" stroke="#a6f28b" stroke-opacity="0.35" />
+    <text x="106" y="45" class="sans"><tspan class="role">Software Infrastructure Engineer</tspan><tspan class="sep"> · </tspan><tspan class="org">Hyderabad City Police, IT Cell</tspan></text>
+    <text x="852" y="45" class="mono date" text-anchor="end">Sep 2026 – Present</text>
+    <text x="106" y="68" class="sans note">Automating field operations and keeping infrastructure running for TSP, HCP and HCSC.</text>
+  </g>
+
+  <g>
+    <text x="28" y="110" class="mono label">2026</text>
+    <circle cx="84" cy="106" r="4.5" fill="#101312" stroke="#8b948e" stroke-width="1.5" />
+    <text x="106" y="111" class="sans"><tspan class="role">Infrastructure &amp; Systems Engineering Intern</tspan><tspan class="sep"> · </tspan><tspan class="org">Medapati Technologies</tspan></text>
+    <text x="852" y="111" class="mono date" text-anchor="end">Jun – Sep 2026</text>
+    <text x="106" y="134" class="sans note">Microservices, NATS messaging, database migrations and incident recovery.</text>
+  </g>
+
+  <g>
+    <text x="28" y="176" class="mono label">2025</text>
+    <circle cx="84" cy="172" r="4.5" fill="#101312" stroke="#a6f28b" stroke-width="1.5" />
+    <text x="106" y="177" class="sans"><tspan class="role">Community and Open-Source Contributor</tspan><tspan class="sep"> · </tspan><tspan class="org">Swecha Telangana</tspan></text>
+    <text x="852" y="177" class="mono date" text-anchor="end">Aug 2025 – Present</text>
+    <text x="106" y="200" class="sans note">Linux and open-source projects, CI/CD pipelines and secure API design.</text>
+  </g>
+
+  <g>
+    <text x="28" y="242" class="mono label">2025</text>
+    <circle cx="84" cy="238" r="4.5" fill="#101312" stroke="#8b948e" stroke-width="1.5" />
+    <text x="106" y="243" class="sans"><tspan class="role">AI &amp; DevOps Tech Lead</tspan><tspan class="sep"> · </tspan><tspan class="org">VISWAM.ai</tspan></text>
+    <text x="852" y="243" class="mono date" text-anchor="end">May – Jul 2025</text>
+    <text x="106" y="266" class="sans note">Flask APIs for model serving; fine-tuned transformer models for Indic languages.</text>
+  </g>
+
+  <g>
+    <text x="28" y="308" class="mono label">2024</text>
+    <circle cx="84" cy="304" r="4.5" fill="#101312" stroke="#8b948e" stroke-width="1.5" />
+    <text x="106" y="309" class="sans"><tspan class="role">Trainee</tspan><tspan class="sep"> · </tspan><tspan class="org">SV Global Services</tspan></text>
+    <text x="852" y="309" class="mono date" text-anchor="end">May – Nov 2024</text>
+    <text x="106" y="332" class="sans note">DevOps pipelines, AWS infrastructure, monitoring and security practices.</text>
+  </g>
+
+  <line x1="28" y1="358" x2="852" y2="358" stroke="#2c3531" />
+
+  <g>
+    <text x="28" y="390" class="mono label">STUDY</text>
+    <text x="106" y="391" class="sans"><tspan class="role">B.Tech, AI &amp; Machine Learning</tspan><tspan class="sep"> · </tspan><tspan class="org">SNIST, Hyderabad</tspan></text>
+    <text x="852" y="391" class="mono date" text-anchor="end">Expected May 2028</text>
+  </g>
+</svg>
