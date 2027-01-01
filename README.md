@@ -2,17 +2,17 @@
 
 <img src="./assets/portrait.svg" alt="Portrait of Vinay drawn in coloured characters" width="250" align="right" />
 
-I build backend services, cloud infrastructure and AI tools. Right now that means keeping systems running for the **Hyderabad City Police IT Cell** while I finish a B.Tech in AI/ML at SNIST.
+I build backend services, cloud infrastructure and AI tools. What I enjoy most is automating the work systems shouldn't need a person for, designing the architecture behind them, and planning the fallbacks for when a part fails.
 
 I like software that holds up when no one is watching it: clear service boundaries, boring deploys, readable logs.
 
-**Interests:** distributed systems, Linux and open-source tooling, security, and getting ML models from a notebook into production.
+**Interests:** distributed systems, Linux and open-source tooling, security, feature engineering, and getting ML models from a notebook into production.
 
 <br clear="right" />
 
 ### `~/experience`
 
-<img src="./assets/experience.svg" alt="Software Infrastructure Engineer at Hyderabad City Police, IT Cell (Sep 2026 to present); Infrastructure and Systems Engineering Intern at Medapati Technologies (2026); Community and Open-Source Contributor at Swecha Telangana (Aug 2025 to present); AI and DevOps Tech Lead at VISWAM.ai (2025); Trainee at SV Global Services (2024); B.Tech in AI and Machine Learning at SNIST, expected May 2028." width="100%" />
+<img src="./assets/experience.svg" alt="Software Engineer - IT Systems & Automation at Hyderabad City Police, IT Cell (Sep 2026 to present); Infrastructure and Systems Engineering Intern at Medapati Technologies (2026); Community and Open-Source Contributor at Swecha Telangana (Aug 2025 to present); AI and DevOps Tech Lead at VISWAM.ai (2025); Trainee at SV Global Services (2024); B.Tech in AI and Machine Learning at SNIST, expected May 2028." width="100%" />
 
 ### `~/stack`
 
